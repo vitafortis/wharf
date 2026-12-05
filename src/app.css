@@ -7,7 +7,7 @@
 @custom-variant touch (@media (pointer: coarse));
 @custom-variant mouse (@media (pointer: fine));
 
-/* The ·modern palette (pg·modern, octo·modern, debrief, Orbital) in sea green: primary hue 165, clear of
+/* The ·modern palette (Lanthorn, octo·modern, debrief, Orbital) in sea green: primary hue 165, clear of
    debrief's cyan (200) and Orbital's blue (255). --success sits at a yellower 140 so status dots don't
    read as the brand colour; the amber of --warning and the red of --danger are unchanged. */
 :root {
